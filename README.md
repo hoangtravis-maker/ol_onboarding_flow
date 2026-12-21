@@ -34,6 +34,7 @@ Reset xóa giỏ hàng, voucher, siêu thị đã chọn và cho mọi tooltip/c
 ### 1. Welcome — `#/welcome`
 "Bạn đã tích điểm thành công" + 4 Deal online.
 - Nút **Mua** của deal đầu tiên có motion theo design (Figma `anim.btn.buy.type=pDeal`): 2 vòng sáng lan ra, dấu "+" trên icon giỏ nảy lên và xoay. Tất cả nút Mua dùng icon giỏ có dấu "+".
+  - Kèm **bàn tay chỉ vào nút Mua** (icon [Phosphor](https://phosphoricons.com) `hand-pointing` bản Fill, giấy phép MIT): ngón tay gõ vào nút cùng nhịp 2s với vòng sáng. Chỉ hiện khi giỏ còn trống, mất sau lần bấm Mua đầu tiên. Bàn tay không chặn chạm: bấm trúng bàn tay vẫn là bấm Mua.
 - Bấm **Mua**: nút đổi thành stepper. Footer hiện "Đặt deal online, nhận ngay tại siêu thị…" và nút **Tiếp tục đặt hàng · N món** (sang Giỏ hàng, motion `anim.btn.cart` + nút nhún nhẹ). Thanh này trượt từ dưới lên khi khách thêm món đầu tiên; màn hình không bị làm tối.
 - **Xem tất cả deal** (dưới 4 deal): đóng màn này, sang Home và tự cuộn tới khu deal. Đi đường này thì không hiện coachmark "Deal của bạn ở đây".
 - Nút Mua có viền trắng + bóng để nổi hẳn lên khỏi ảnh sản phẩm.
