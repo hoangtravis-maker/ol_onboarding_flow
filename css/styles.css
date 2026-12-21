@@ -54,6 +54,8 @@ textarea { font: inherit; }
   body { display: flex; align-items: center; justify-content: center; min-height: 100vh; padding: 24px 0; }
   .device { width: 375px; height: 812px; max-height: calc(100vh - 48px); border-radius: 32px; box-shadow: 0 24px 64px rgba(23, 25, 35, 0.25); }
 }
+/* màn nhỏ (điện thoại / khung xem artifact): cao theo khung chứa thay vì 100dvh để không bị dư hoặc thiếu chiều cao */
+@media (max-width: 519px) { .device { height: 100%; } }
 
 .scr { position: absolute; inset: 0; display: flex; flex-direction: column; background: #fff; }
 .body { flex: 1; overflow-y: auto; overflow-x: hidden; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; }
