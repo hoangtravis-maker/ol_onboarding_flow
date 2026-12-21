@@ -145,12 +145,16 @@ textarea { font: inherit; }
 @keyframes vc-beat { 0%, 30%, 100% { transform: scale(1); } 15% { transform: scale(1.15); } }
 /* Welcome: "Xem tất cả deal" */
 .wl-all { display: flex; align-items: center; justify-content: center; gap: 2px; margin: -8px auto 24px; padding: 8px 16px; color: var(--brand); font-size: 14px; line-height: 20px; font-weight: 600; }
-@media (prefers-reduced-motion: reduce) { .anim-buy::before, .anim-buy::after, .anim-cart::before, .anim-cart::after, .anim-buy .buy-ic path, .anim-cart .buy-ic path, .wl-foot.slide-up, .anim-strong, .cart-hint::before, .cart-hint > svg, .vc-hint .vc-act, .vc-hint .vc-act::before { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .anim-buy::before, .anim-buy::after, .anim-cart::before, .anim-cart::after, .anim-buy .buy-ic path, .anim-cart .buy-ic path, .wl-foot.slide-up, .anim-strong, .cart-hint::before, .cart-hint > svg, .vc-hint .vc-act, .vc-hint .vc-act::before, .hand-tip { animation: none; } }
 .deal-name { position: absolute; left: 8px; right: 8px; top: 191px; font-size: 12px; line-height: 16px; font-weight: 600; text-align: center; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 /* biến thể ở Home: tile 173×181, ảnh lệch 22/15 */
 .deal-home .deal-tile { height: 181px; }
 .deal-home .deal-img { top: 15px; transform: none; right: 0; }
 .deal-home .deal-name { top: 193px; }
+/* bàn tay "gõ" vào nút Mua, cùng nhịp 2s với vòng sáng: nhấn đúng lúc vòng sáng bung ra */
+.hand-tip { position: absolute; right: 14px; top: 159px; z-index: 2; pointer-events: none; overflow: visible; fill: #fff; stroke: var(--primary); stroke-width: 18; stroke-linejoin: round; paint-order: stroke; filter: drop-shadow(0 2px 3px rgba(23, 25, 35, 0.3)); transform-origin: 44% 6%; animation: hand-tap 2s infinite; }
+.deal-home .hand-tip { top: 157px; }
+@keyframes hand-tap { 0% { transform: scale(0.88); } 8% { transform: none; animation-timing-function: ease-in-out; } 30%, 70% { transform: translate(6px, 9px); animation-timing-function: ease-in-out; } 92% { transform: none; } 100% { transform: scale(0.88); } }
 
 /* ---------- 1. Welcome ---------- */
 .scr-welcome { background: var(--surface-2); box-shadow: 0 2px 8px rgba(23, 25, 35, 0.12); }
